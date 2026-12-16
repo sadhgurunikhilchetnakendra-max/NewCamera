@@ -1,0 +1,16 @@
+/workspace/vijays-view/app/src/main/java/com/vijay/view/CameraController.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/Models.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/GeminiAdvisorService.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/MainActivity.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/SettingsSheet.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/ExposureController.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/ProPanel.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/Theme.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/OverlayCanvas.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/Onboarding.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/AutoFitTextureView.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/CameraViewModel.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/CameraHardwareProfiler.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/ShotPresetEngine.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/ShotsSheet.kt
+/workspace/vijays-view/app/src/main/java/com/vijay/view/CameraScreen.kt

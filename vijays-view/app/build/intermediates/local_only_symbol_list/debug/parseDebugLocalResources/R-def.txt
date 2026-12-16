@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color amber
+color glass
+color ic_launcher_background
+color ink
+color white
+drawable ic_launcher_foreground
+drawable ic_launcher_monochrome
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string cd_ai
+string cd_aspect
+string cd_flash
+string cd_flip
+string cd_gallery
+string cd_settings
+string cd_shutter
+string cd_timer
+string cd_zoom
+string onboard_next
+string onboard_skip
+string onboard_start
+string perm_body
+string perm_denied
+string perm_denied_body
+string perm_grant
+string perm_title
+style Theme.VijaysView
+xml file_paths

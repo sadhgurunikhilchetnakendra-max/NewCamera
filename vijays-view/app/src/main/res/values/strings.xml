@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vijay\'s View</string>
+
+    <string name="cd_gallery">Open gallery</string>
+    <string name="cd_shutter">Capture photo</string>
+    <string name="cd_flip">Flip camera</string>
+    <string name="cd_flash">Toggle flash</string>
+    <string name="cd_aspect">Change aspect ratio</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_ai">Shot Coach</string>
+    <string name="cd_zoom">Zoom</string>
+    <string name="cd_timer">Self timer</string>
+
+    <string name="perm_title">Camera access</string>
+    <string name="perm_body">Vijay\'s View needs the camera to show a live viewfinder and save photos. Nothing leaves your phone unless you add a Gemini key.</string>
+    <string name="perm_grant">Grant permission</string>
+    <string name="perm_denied">Camera permission denied</string>
+    <string name="perm_denied_body">Enable camera access in Settings to start shooting.</string>
+    <string name="onboard_skip">Skip</string>
+    <string name="onboard_next">Next</string>
+    <string name="onboard_start">Start shooting</string>
+</resources>

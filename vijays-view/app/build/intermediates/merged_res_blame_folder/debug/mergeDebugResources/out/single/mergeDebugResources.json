@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.vijay.view.app-debug-51:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.vijay.view.app-main-53:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.vijay.view.app-debug-51:/xml_file_paths.xml.flat",
+        "source": "com.vijay.view.app-main-53:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.vijay.view.app-debug-51:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.vijay.view.app-main-53:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.vijay.view.app-debug-51:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.vijay.view.app-main-53:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "com.vijay.view.app-debug-51:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.vijay.view.app-main-53:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

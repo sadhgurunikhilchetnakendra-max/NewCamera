@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber">#FFB020</color>
+    <color name="glass">#B30B0B0C</color>
+    <color name="ic_launcher_background">#0B0B0C</color>
+    <color name="ink">#0B0B0C</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Vijay\'s View</string>
+    <string name="cd_ai">Shot Coach</string>
+    <string name="cd_aspect">Change aspect ratio</string>
+    <string name="cd_flash">Toggle flash</string>
+    <string name="cd_flip">Flip camera</string>
+    <string name="cd_gallery">Open gallery</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_shutter">Capture photo</string>
+    <string name="cd_timer">Self timer</string>
+    <string name="cd_zoom">Zoom</string>
+    <string name="onboard_next">Next</string>
+    <string name="onboard_skip">Skip</string>
+    <string name="onboard_start">Start shooting</string>
+    <string name="perm_body">Vijay\'s View needs the camera to show a live viewfinder and save photos. Nothing leaves your phone unless you add a Gemini key.</string>
+    <string name="perm_denied">Camera permission denied</string>
+    <string name="perm_denied_body">Enable camera access in Settings to start shooting.</string>
+    <string name="perm_grant">Grant permission</string>
+    <string name="perm_title">Camera access</string>
+    <style name="Theme.VijaysView" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>

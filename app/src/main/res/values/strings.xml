@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vijay\'s View</string>
+    <string name="permission_camera_title">Camera Access Required</string>
+    <string name="permission_camera_rationale">Vijay\'s View inspects your device\'s real Camera2 hardware pipeline to enable precision capture, live exposure telemetry, and manual optics control.</string>
+    <string name="permission_camera_permanently_denied">Camera permission was permanently denied. Enable Camera access in Android Settings to use Vijay\'s View.</string>
+    <string name="permission_grant_button">Grant Camera Access</string>
+    <string name="permission_open_settings">Open App Settings</string>
+    <string name="cd_shutter">Capture photo</string>
+    <string name="cd_flip_camera">Switch camera lens facing</string>
+    <string name="cd_open_gallery">Open captured gallery</string>
+    <string name="cd_flash_toggle">Cycle flash and torch mode</string>
+    <string name="cd_aspect_ratio">Cycle viewfinder aspect ratio</string>
+    <string name="cd_timer_toggle">Cycle self timer</string>
+    <string name="cd_overlay_toggle">Ghost pose reference overlay</string>
+    <string name="cd_open_settings">Open hardware profile and settings</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_delete_photo">Delete photo</string>
+    <string name="cd_share_photo">Share photo</string>
+    <string name="cd_use_as_overlay">Use photo as ghost reference overlay</string>
+    <string name="cd_export_json">Export device capability JSON report</string>
+    <string name="cd_overlay_lock">Toggle overlay transform lock</string>
+    <string name="cd_overlay_reset">Reset overlay position, scale, and rotation</string>
+    <string name="cd_overlay_remove">Remove ghost reference overlay</string>
+    <string name="cd_overlay_pick">Pick reference image</string>
+    <string name="cd_overlay_mode">Cycle overlay visual mode</string>
+    <string name="mode_auto">AUTO</string>
+    <string name="mode_pro">PRO</string>
+    <string name="mode_shots">SHOTS</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="gallery_title">Captures</string>
+    <string name="gallery_empty_title">No captures yet</string>
+    <string name="gallery_empty_subtitle">Photos and RAW DNG files captured in Vijay\'s View are saved to Pictures/VijaysView.</string>
+    <string name="settings_title">Hardware &amp; Calibration</string>
+    <string name="no_camera_detected">No Camera2 hardware sensor was reported by this device.</string>
+</resources>

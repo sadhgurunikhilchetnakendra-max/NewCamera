@@ -1,0 +1,8 @@
+{
+  "name": "Vijay's View",
+  "description": "Native Android Camera2 photography and cinematography app with hardware-first capability discovery, manual exposure control, RAW DNG capture, and ghost reference overlay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
